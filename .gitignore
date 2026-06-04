@@ -1,0 +1,52 @@
+# Chromium build artifacts
+chromium/out/
+chromium/src/
+
+# Build directories
+build/
+dist/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+node_modules/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Release artifacts
+*.zip
+*.tar.gz
+*.deb
+*.rpm
+
+# User data
+profiles/
+cache/
+.skysurf/
